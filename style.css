@@ -1,0 +1,114 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@1..144,1..1000&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+     font-family: "Google Sans Flex", sans-serif;
+}
+.navbar{
+    background-color: #FD6569;
+    padding: 20px;
+}
+.container{
+    padding: 10px;
+    
+}
+.book-container{
+    background-color: black;
+    color: white;
+    width: 25%;
+    font-size: 17px;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+.book-container h2{
+    color: #FD6569;
+    font-weight: 600;
+}
+.book-container button{
+    border: none;
+    background-color: #FD6569;
+    color: black;
+    padding: 5px 10px 5px 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 10px;
+}
+.addbtn{
+    border: none;
+    border-radius: 100%;
+    background-color: #FD6569;
+    color: black;
+    padding: 20px 30px 20px 30px;
+    font-size: 40px;
+    font-weight: 500;
+    position: fixed;
+    right: 30px;
+    bottom: 20px;
+}
+.overlay-popup{
+    background-color: black;
+    width: 100vw;
+    height: 100vh;
+    opacity: 0.8;
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 1;
+    display: none;
+}
+.popupbox{
+    background-color: #FD6569;
+    color: black;
+    width: 40%;
+    position: absolute;
+    left: 30%;
+    top: 20%;
+    z-index: 2;
+    padding: 30px;
+    border-radius: 10px;
+    display: none;
+}
+.popupbox input{
+    width: 100%;
+    padding: 5px;
+    background: transparent;
+    border: none;
+    border-bottom: solid 1px black;
+    margin-top: 10px;
+}
+.popupbox textarea{
+    width: 100%;
+    padding: 5px;
+    background: transparent;
+    border: solid 1px black;
+    margin-top: 10px;
+}
+.popupbox input::placeholder{
+    color: black;
+    letter-spacing: 1px;
+}
+.popupbox textarea::placeholder{
+    color: black;
+    letter-spacing: 1px;
+}
+.popupbox input:focus{
+    outline: none;
+}
+.popupbox textarea:focus{
+    outline: none;
+}
+.popupbox button{
+    border: none;
+    background-color: black;
+    color: white;
+    padding: 5px 10px 5px 10px;
+    margin-top: 10px;
+    font-size: 16px;
+    border-radius: 10px;  
+}
